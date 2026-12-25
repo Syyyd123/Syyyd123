@@ -1,6 +1,6 @@
 {
  "user": "Syyyd123",
- "fetched": "2026-12-24",
+ "fetched": "2026-12-25",
  "days": [
   {
    "date": "2025-12-21",
@@ -1840,23 +1840,28 @@
   {
    "date": "2026-12-23",
    "level": 1,
-   "count": 10
+   "count": 13
   },
   {
    "date": "2026-12-24",
-   "level": 0,
-   "count": 0
+   "level": 1,
+   "count": 4
+  },
+  {
+   "date": "2026-12-25",
+   "level": 1,
+   "count": 1
   }
  ],
  "stats": {
-  "total": 1825,
+  "total": 1833,
   "longest_streak": 10,
-  "current_streak": 3,
+  "current_streak": 5,
   "best_day": {
    "date": "2026-11-24",
    "level": 4,
    "count": 75
   },
-  "active_days": 137
+  "active_days": 139
  }
 }
