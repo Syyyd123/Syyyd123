@@ -1,6 +1,6 @@
 {
  "user": "Syyyd123",
- "fetched": "2027-01-01",
+ "fetched": "2027-01-02",
  "days": [
   {
    "date": "2025-12-28",
@@ -1419,7 +1419,7 @@
   },
   {
    "date": "2026-10-07",
-   "level": 4,
+   "level": 3,
    "count": 58
   },
   {
@@ -1664,7 +1664,7 @@
   },
   {
    "date": "2026-11-25",
-   "level": 4,
+   "level": 3,
    "count": 58
   },
   {
@@ -1694,7 +1694,7 @@
   },
   {
    "date": "2026-12-01",
-   "level": 2,
+   "level": 1,
    "count": 19
   },
   {
@@ -1840,28 +1840,33 @@
   {
    "date": "2026-12-30",
    "level": 2,
-   "count": 19
+   "count": 37
   },
   {
    "date": "2026-12-31",
-   "level": 1,
-   "count": 3
+   "level": 2,
+   "count": 25
   },
   {
    "date": "2027-01-01",
-   "level": 0,
-   "count": 0
+   "level": 4,
+   "count": 78
+  },
+  {
+   "date": "2027-01-02",
+   "level": 1,
+   "count": 12
   }
  ],
  "stats": {
-  "total": 1878,
+  "total": 2008,
   "longest_streak": 10,
-  "current_streak": 5,
+  "current_streak": 7,
   "best_day": {
-   "date": "2026-11-24",
+   "date": "2027-01-01",
    "level": 4,
-   "count": 75
+   "count": 78
   },
-  "active_days": 143
+  "active_days": 145
  }
 }
